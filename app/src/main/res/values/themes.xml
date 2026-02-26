@@ -1,0 +1,44 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+
+    <!-- Base Theme -->
+    <style name="Theme.Ecowastescanner" parent="Theme.Material3.Light.NoActionBar">
+
+        <!-- Primary Color -->
+        <item name="colorPrimary">@color/green_primary</item>
+        <item name="colorOnPrimary">@color/white</item>
+
+        <!-- Secondary -->
+        <item name="colorSecondary">@color/green_light</item>
+        <item name="colorOnSecondary">@color/black</item>
+
+        <!-- Status Bar -->
+        <item name="android:statusBarColor">@color/green_dark</item>
+        <item name="android:navigationBarColor">@color/green_primary</item>
+
+        <!-- Background -->
+        <item name="android:colorBackground">@color/white</item>
+
+        <!-- Toolbar -->
+        <item name="toolbarStyle">@style/EcoToolbar</item>
+
+        <!-- Bottom Navigation -->
+        <item name="bottomNavigationStyle">@style/EcoBottomNav</item>
+
+    </style>
+
+
+    <!-- Custom Toolbar -->
+    <style name="EcoToolbar" parent="Widget.Material3.Toolbar">
+        <item name="android:background">@color/green_primary</item>
+        <item name="titleTextColor">@color/white</item>
+    </style>
+
+
+    <!-- Bottom Navigation Style -->
+    <style name="EcoBottomNav" parent="Widget.Material3.BottomNavigationView">
+        <item name="itemIconTint">@color/green_primary</item>
+        <item name="itemTextColor">@color/green_primary</item>
+        <item name="android:background">@color/white</item>
+    </style>
+
+</resources>

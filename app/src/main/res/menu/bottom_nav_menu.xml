@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <item android:id="@+id/nav_dashboard"
+        android:title="Beranda"
+        android:icon="@drawable/ic_dashboard"/>
+
+    <item android:id="@+id/nav_scan"
+        android:title="Scan"
+        android:icon="@drawable/ic_scan"/>
+
+    <item android:id="@+id/nav_waste"
+        android:title="Sampah"
+        android:icon="@drawable/ic_waste"/>
+
+    <item android:id="@+id/nav_history"
+        android:title="Riwayat"
+        android:icon="@drawable/ic_history"/>
+
+    <item android:id="@+id/nav_profile"
+        android:title="Profil"
+        android:icon="@drawable/ic_profile"/>
+
+</menu>

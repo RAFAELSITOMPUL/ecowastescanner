@@ -1,0 +1,88 @@
+<resources>
+    <string name="app_name">EcoWaste Scanner</string>
+
+    <!-- General -->
+    <string name="save">Simpan</string>
+    <string name="update">Update</string>
+    <string name="delete">Hapus</string>
+    <string name="cancel">Batal</string>
+    <string name="edit">Edit</string>
+    <string name="yes">Ya</string>
+    <string name="no">Tidak</string>
+    <string name="search">Cari</string>
+    <string name="logout">Keluar</string>
+
+    <!-- Login -->
+    <string name="login">Masuk</string>
+    <string name="register">Daftar</string>
+    <string name="email">Email</string>
+    <string name="password">Password</string>
+    <string name="name">Nama Lengkap</string>
+    <string name="dont_have_account">Belum punya akun?</string>
+    <string name="already_have_account">Sudah punya akun?</string>
+
+    <!-- Dashboard -->
+    <string name="dashboard_title">Dashboard Sampah</string>
+    <string name="total_waste">Total Sampah</string>
+    <string name="total_scan">Total Scan</string>
+    <string name="total_weight">Total Berat</string>
+
+    <!-- Scan -->
+    <string name="scan_qr">Scan QR Produk</string>
+    <string name="scan_result">Hasil Scan</string>
+    <string name="scan_now">Mulai Scan</string>
+    <string name="scan_success">Scan Berhasil</string>
+    <string name="scan_failed">Scan Gagal</string>
+
+    <!-- Waste CRUD -->
+    <string name="waste_data">Data Sampah</string>
+    <string name="add_waste">Tambah Sampah</string>
+    <string name="waste_name">Nama Sampah</string>
+    <string name="waste_category">Kategori</string>
+    <string name="waste_weight">Berat (kg)</string>
+    <string name="qr_code">QR Code</string>
+    <string name="plastic">Plastik</string>
+    <string name="organic">Organik</string>
+    <string name="paper">Kertas</string>
+    <string name="metal">Logam</string>
+    <string name="glass">Kaca</string>
+
+    <!-- History -->
+    <string name="scan_history">Riwayat Scan</string>
+    <string name="scan_date">Tanggal Scan</string>
+    <string name="no_history">Belum ada riwayat</string>
+
+    <!-- Tips -->
+    <string name="recycle_tips">Tips Daur Ulang</string>
+    <string name="tip_1">Pisahkan sampah organik dan anorganik</string>
+    <string name="tip_2">Gunakan ulang botol plastik</string>
+    <string name="tip_3">Kurangi penggunaan kantong plastik</string>
+    <string name="tip_4">Manfaatkan sampah organik menjadi kompos</string>
+
+    <!-- Statistics -->
+    <string name="statistics">Statistik Pribadi</string>
+    <string name="weekly_chart">Grafik Mingguan</string>
+    <string name="monthly_chart">Grafik Bulanan</string>
+
+    <!-- Profile -->
+    <string name="profile">Profil</string>
+    <string name="edit_profile">Edit Profil</string>
+    <string name="change_password">Ganti Password</string>
+
+    <!-- Navbar -->
+    <string name="nav_dashboard">Dashboard</string>
+    <string name="nav_scan">Scan</string>
+    <string name="nav_waste">Data</string>
+    <string name="nav_history">History</string>
+    <string name="nav_tips">Tips</string>
+    <string name="nav_stats">Statistik</string>
+    <string name="nav_profile">Profil</string>
+
+    <!-- Validation -->
+    <string name="field_required">Field tidak boleh kosong</string>
+    <string name="invalid_email">Email tidak valid</string>
+    <string name="password_min">Password minimal 6 karakter</string>
+
+    <!-- Dialog -->
+    <string name="delete_confirmation">Yakin ingin menghapus data?</string>
+</resources>
